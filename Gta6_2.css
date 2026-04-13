@@ -1,0 +1,23 @@
+body { margin: 0; background: #222; overflow: hidden; font-family: sans-serif; }
+canvas { display: block; background: #448844; } /* Grass Color */
+
+#controls {
+    position: absolute; bottom: 20px; width: 100%;
+    display: flex; justify-content: space-between; padding: 0 20px;
+    box-sizing: border-box; pointer-events: none;
+}
+
+button {
+    pointer-events: auto; width: 60px; height: 60px;
+    background: rgba(0,0,0,0.6); color: white; border: 2px solid #fff;
+    border-radius: 10px; font-weight: bold;
+}
+
+.d-pad { display: flex; flex-direction: column; align-items: center; }
+.side-btns { display: flex; gap: 60px; }
+
+#btnAction {
+    width: 80px; height: 80px; border-radius: 50%;
+    background: rgba(200, 0, 0, 0.7); align-self: flex-end;
+}
+
